@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Dice Roller</title>
+  <style>
+    body { 
+      font-family: Arial; 
+      padding: 10px;
+      background: #1f1f1f;
+      color: #ddd;
+    }
+    label { display: block; margin-top: 10px; }
+    input, select, button {
+      width: 100%;
+      padding: 6px;
+      margin-top: 5px;
+      background: #2a2a2a;
+      color: white;
+      border: 1px solid #555;
+      border-radius: 4px;
+    }
+    button {
+      background: #444;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <h3>Кастомные кубы</h3>
+
+  <label>
+    Количество кубов
+    <input type="number" id="count" min="1" value="1">
+  </label>
+
+  <label>
+    Размер куба
+    <select id="size">
+      <option value="4">d4</option>
+      <option value="6" selected>d6</option>
+      <option value="8">d8</option>
+      <option value="10">d10</option>
+      <option value="12">d12</option>
+      <option value="20">d20</option>
+      <option value="100">d100</option>
+    </select>
+  </label>
+
+  <button id="roll">Бросить</button>
+
+  <div id="result" style="margin-top:10px;"></div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

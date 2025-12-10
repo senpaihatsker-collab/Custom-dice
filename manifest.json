@@ -1,0 +1,20 @@
+{
+  "name": "Custom Dice Roller",
+  "version": "1.1.0",
+  "id": "custom-dice-roller",
+  "description": "Кастомные кубы с панелью и иконкой.",
+  "author": "Ваше имя",
+  "entry": "index.html",
+  "icon": "icon.svg",
+  "actions": [
+    {
+      "id": "open-custom-dice",
+      "title": "Custom Dice",
+      "icon": "icon.svg",
+      "tooltip": "Кастомные кубы",
+      "dock": {
+        "size": { "width": 260, "height": 260 }
+      }
+    }
+  ]
+}
